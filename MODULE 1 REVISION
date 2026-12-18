@@ -1,0 +1,38 @@
+name = "Boboye"
+price = 5000
+print(name)
+print(price)
+price = 7000
+print(price)
+tomato = 6000
+pepper = 2000
+total = tomato + pepper
+print(total)
+
+#====data types =
+
+name = "Boboye"
+price = 5000
+weight = 3.5
+is_student = True
+
+print(name)
+print(price)
+print(weight)
+print(is_student)
+
+print(type(name))
+print(type(price))
+print(type(weight))
+print(type(is_student))
+
+#====CONDITIONAL STATEMENTS ====
+
+score = 65
+
+if score >= 70:
+        print("A")
+elif score >= 50:
+        print("Pass")
+else:
+    print("Fail")
