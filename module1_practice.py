@@ -14,3 +14,13 @@ import math
 print(math.sqrt(25))
 print(math.sqrt(100))
 print(math.pi)
+
+# Topic 7: File Handling
+file = open(" notes.txt" , "w")
+file.write("Hello Grandma\n")
+file.write("Python is sweet\n")
+file.close()
+
+file = open("notes.txt" , "r"
+print(file.read())
+file.close()
