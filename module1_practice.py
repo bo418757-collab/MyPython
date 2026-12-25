@@ -24,3 +24,10 @@ file.close()
 file = open("notes.txt" , "r"
 print(file.read())
 file.close()
+
+# Topic 8: Exception Handling
+try:
+   result = 10/0
+   print(result)
+   except:
+       print("You cannot divide by zero")
