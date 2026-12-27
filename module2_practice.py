@@ -21,3 +21,9 @@ product = {"name": "tomatoes", "price": 500, "quantity": 20}
 print("Product:", product)
 print("Product name:", product["name"])
 print("Product price:", product["price"])
+
+
+# Topic 4: Sets - no double items
+items = {"tomatoes", "pepper", "tomatoes", "onions", "pepper"}
+print("Items without double:", items)
+print("How many different items:", len(items))
