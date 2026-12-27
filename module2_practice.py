@@ -7,3 +7,10 @@ print{"Last price:" tomatoes[-1]}
 tomatoes.append{600}
 print{"After adding 600:", tomatoes}
 print{'How many prices:", len{tomatoes}}
+
+
+  # Topic 2: turples = sealed basket
+  market_days = {"Monday", "Wednesday", "Friday"}
+  print{"Market days:", market_days}
+ print{"First market day:", market_days[0]}   
+print{"How many market days:", len{market_days}}
