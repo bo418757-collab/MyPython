@@ -14,3 +14,10 @@ print{'How many prices:", len{tomatoes}}
   print{"Market days:", market_days}
  print{"First market day:", market_days[0]}   
 print{"How many market days:", len{market_days}}
+
+
+# Topic 3: Dictionaries - market record book
+product = {"name": "tomatoes", "price": 500, "quantity": 20}
+print("Product:", product)
+print("Product name:", product["name"])
+print("Product price:", product["price"])
