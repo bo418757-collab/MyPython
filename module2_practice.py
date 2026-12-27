@@ -27,3 +27,11 @@ print("Product price:", product["price"])
 items = {"tomatoes", "pepper", "tomatoes", "onions", "pepper"}
 print("Items without double:", items)
 print("How many different items:", len(items))
+
+
+# Topic 5: Strings - words in quotes
+shop_name = "Hilltop Business"
+print("Shop name:", shop_name)
+print("First letter:",shop_name[0])
+print("How many letter:', len(shop_name))
+print("Big letters:", shop_name.upper())
