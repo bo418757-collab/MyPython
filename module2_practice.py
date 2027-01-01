@@ -13,7 +13,7 @@ print("How many prices:", len{tomatoes})
   market_days = ("Monday", "Wednesday", "Friday")
   print("Market days:", market_days)
  print("First market day:", market_days[0])  
-print("How many market days:", len{market_days})
+print("How many market days:", len(market_days))
 
 
 # Topic 3: Dictionaries - market record book
