@@ -6,7 +6,7 @@ print("First price:" , tomatoes[0])
 print("Last price:", tomatoes[-1])
 tomatoes.append(600)
 print("After adding 600:", tomatoes)
-print("How many prices:", len{tomatoes})
+print("How many prices:", len(tomatoes))
 
 
   # Topic 2: turples = sealed basket
