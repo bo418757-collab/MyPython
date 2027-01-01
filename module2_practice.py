@@ -33,7 +33,7 @@ print("How many different items:", len(items))
 shop_name = "Hilltop Business"
 print("Shop name:", shop_name)
 print("First letter:",shop_name[0])
-print("How many letter:', len(shop_name))
+print("How many letter:", len(shop_name))
 print("Big letters:", shop_name.upper())
 
  # Topic 6: For Loop - repeat for each item
