@@ -35,3 +35,8 @@ print("Shop name:", shop_name)
 print("First letter:",shop_name[0])
 print("How many letter:', len(shop_name))
 print("Big letters:", shop_name.upper())
+
+ # Topic 6: For Loop - repeat for each item
+numbers = [10, 20, 30]
+for number in numbers:
+    print(number + 5)     
